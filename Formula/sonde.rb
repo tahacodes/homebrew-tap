@@ -7,22 +7,22 @@ class Sonde < Formula
   on_macos do
     on_arm do
       url "https://github.com/tahacodes/sonde/releases/download/v0.1.0/sonde-macos-arm64.tar.gz"
-      sha256 "b33c2622dd59df63a44c626df90c72ba35b16b04a4c0f4ff189f0e5c1f52f8c3"
+      sha256 "8f18e88ddb71059943428efc824f6b90e494f8f86a9440a9a3f7ff42e2306521"
     end
     on_intel do
       url "https://github.com/tahacodes/sonde/releases/download/v0.1.0/sonde-macos-x86_64.tar.gz"
-      sha256 "79bf7550526290cbfd63b84c84e99f695a1267939aa38d6d4c8409b8d6472f78"
+      sha256 "2d7991182bf2a70f7ad4fbe613d181f3611a46dd38457d6c15694f1f29c3f727"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/tahacodes/sonde/releases/download/v0.1.0/sonde-linux-arm64.tar.gz"
-      sha256 "07c1365a0f787b916c82115f8eb8ee648db74ab78b2eb526e437c7837c1633a3"
+      sha256 "3807433dce87f1d8765d80685988eae2f4edb0113ccd4d614d040a4c2efb6d93"
     end
     on_intel do
       url "https://github.com/tahacodes/sonde/releases/download/v0.1.0/sonde-linux-x86_64.tar.gz"
-      sha256 "c5e305aa95fdfb0d5186a21a94b7baf8dcf20f0250cb450bdf9d1608f771bd5c"
+      sha256 "5d4f6da3b91ca274a9fef5c96f87da07e4651f9081a599fa6af475e36ed31f82"
     end
   end
 
