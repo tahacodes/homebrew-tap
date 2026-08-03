@@ -1,40 +1,41 @@
 class Sonde < Formula
   desc "Multi-layer network measurement for any connection"
   homepage "https://github.com/tahacodes/sonde"
-  version "0.1.0"
+  version "0.2.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/tahacodes/sonde/releases/download/v0.1.0/sonde-macos-arm64.tar.gz"
-      sha256 "8f18e88ddb71059943428efc824f6b90e494f8f86a9440a9a3f7ff42e2306521"
+      url "https://github.com/tahacodes/sonde/releases/download/v0.2.0/sonde-macos-arm64.tar.gz"
+      sha256 "ef9a35ac3830a934bbb6b6b13f373046b7094e4139304bebbcd40838410cdc57"
     end
     on_intel do
-      url "https://github.com/tahacodes/sonde/releases/download/v0.1.0/sonde-macos-x86_64.tar.gz"
-      sha256 "2d7991182bf2a70f7ad4fbe613d181f3611a46dd38457d6c15694f1f29c3f727"
+      url "https://github.com/tahacodes/sonde/releases/download/v0.2.0/sonde-macos-x86_64.tar.gz"
+      sha256 "d22bf06ac224a58275fa6e7e7c729cd798a47f660beb7e6aa5484e07becef1e6"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/tahacodes/sonde/releases/download/v0.1.0/sonde-linux-arm64.tar.gz"
-      sha256 "3807433dce87f1d8765d80685988eae2f4edb0113ccd4d614d040a4c2efb6d93"
+      url "https://github.com/tahacodes/sonde/releases/download/v0.2.0/sonde-linux-arm64.tar.gz"
+      sha256 "21df12103a9102d34de335f45456e7bee37e63f27f3b959308664d93993f3c47"
     end
     on_intel do
-      url "https://github.com/tahacodes/sonde/releases/download/v0.1.0/sonde-linux-x86_64.tar.gz"
-      sha256 "5d4f6da3b91ca274a9fef5c96f87da07e4651f9081a599fa6af475e36ed31f82"
+      url "https://github.com/tahacodes/sonde/releases/download/v0.2.0/sonde-linux-x86_64.tar.gz"
+      sha256 "40bf0329038193ad0662dcc64934c4d86dfc771cad12804f95c610b28f88ef24"
     end
   end
 
   def install
     bin.install "sonde"
-    pkgshare.install "sonde.example.zon"
+    pkgshare.install "sonde.example.yaml"
   end
 
   def caveats
     <<~EOS
-      Copy the example config and edit it:
-        cp #{opt_pkgshare}/sonde.example.zon ~/.config/sonde.zon
+      sonde runs on built-in defaults with no config. To customise, copy the
+      example and edit it:
+        cp #{opt_pkgshare}/sonde.example.yaml ./sonde.yaml
 
       L3 (ICMP) probing and interface pinning need elevated privileges; run
       those with sudo. Everything else runs unprivileged.
